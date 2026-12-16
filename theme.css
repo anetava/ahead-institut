@@ -146,3 +146,8 @@ html[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]):focus,
 html[data-theme="dark"] select:focus { border-color: var(--ahead-gold); }
 html[data-theme="dark"] :focus-visible { outline: 2px solid #f3d9aa; outline-offset: 3px; }
 html[data-theme="dark"] ::selection { background: var(--ahead-gold); color: #142638; }
+
+/* Light mode — contrast on tinted panels and dark preview cards. */
+html[data-theme="light"] .credential-preview > .gold { color: #75572e !important; }
+html[data-theme="light"] .credential-preview .grid .gold { color: #cbb184; }
+html[data-theme="light"] #corporate .eyebrow { color: #75572e; }
