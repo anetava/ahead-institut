@@ -1,0 +1,148 @@
+/* AHEAD shared appearance — dark theme, explicit paired surfaces and ink. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ahead-bg: #101e2b;
+  --ahead-surface: #1b2e3e;
+  --ahead-ink: #f5f1e7;
+  --ahead-muted: #c9d2dc;
+  --ahead-gold: #e0c69a;
+  --ahead-border: #8d7960;
+  background: var(--ahead-bg);
+  color: var(--ahead-ink);
+}
+html[data-theme="dark"] body {
+  background: var(--ahead-bg);
+  color: var(--ahead-ink);
+}
+html[data-theme="dark"] header, html[data-theme="dark"] footer {
+  background: #142638;
+  color: var(--ahead-ink);
+  border-color: #506070;
+}
+html[data-theme="dark"] .hero, html[data-theme="dark"] .dark {
+  background: #142638;
+  color: var(--ahead-ink);
+}
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .card.dark,
+html[data-theme="dark"] .dark .card {
+  background: var(--ahead-surface);
+  color: var(--ahead-ink);
+  border-color: var(--ahead-border);
+}
+html[data-theme="dark"] .card h2,
+html[data-theme="dark"] .card.dark h2,
+html[data-theme="dark"] .dark .card h2,
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .gold,
+html[data-theme="dark"] .hero-meta,
+html[data-theme="dark"] h1 em {
+  color: var(--ahead-gold);
+}
+html[data-theme="dark"] small { opacity: 1; }
+html[data-theme="dark"] .notice {
+  background: #263a4b;
+  color: var(--ahead-ink);
+  border-color: var(--ahead-gold);
+}
+html[data-theme="dark"] .hubtile { border-color: #8d7960; }
+html[data-theme="dark"] .hubtile.school { background: #243f37; color: #eef7ef; }
+html[data-theme="dark"] .hubtile.professional { background: #20394c; color: #f5f1e7; }
+html[data-theme="dark"] .hubtile.digital { background: #1d415a; color: #eef7ff; }
+html[data-theme="dark"] .hubtile.corporate { background: #4a3529; color: #fff3e7; }
+
+/* Each division keeps its own palette in both appearances. */
+html[data-theme="dark"] #skola,
+html[data-theme="dark"] #flex,
+html[data-theme="dark"] #international {
+  background: #192f29 !important;
+  color: #eef7ef !important;
+}
+html[data-theme="dark"] #skola .card,
+html[data-theme="dark"] #flex .card,
+html[data-theme="dark"] #international .card {
+  background: #243f37 !important;
+  color: #eef7ef !important;
+  border-color: #789a83;
+}
+html[data-theme="dark"] #skola .gold,
+html[data-theme="dark"] #flex .eyebrow,
+html[data-theme="dark"] #international .eyebrow { color: #b8d7c1 !important; }
+html[data-theme="dark"] #digital {
+  background: #142f45 !important;
+  color: #eef7ff !important;
+}
+html[data-theme="dark"] #digital .card {
+  background: #1d415a !important;
+  color: #eef7ff !important;
+  border-color: #789eb8;
+}
+html[data-theme="dark"] #digital .gold { color: #b9d9f0 !important; }
+html[data-theme="dark"] #programy,
+html[data-theme="dark"] #professional {
+  background: #142638;
+  color: var(--ahead-ink);
+}
+html[data-theme="dark"] #programy .card,
+html[data-theme="dark"] #professional .card {
+  background: #20394c;
+  color: var(--ahead-ink);
+  border-color: var(--ahead-border);
+}
+html[data-theme="dark"] #corporate {
+  background: #35271f;
+  color: #fff3e7;
+}
+html[data-theme="dark"] #corporate .card {
+  background: #4a3529;
+  color: #fff3e7;
+  border-color: #a28770;
+}
+html[data-theme="dark"] #corporate .eyebrow { color: #f1ccb0; }
+
+/* Credentials are real looking paper/card previews: keep their own ink. */
+.credential-preview .diploma-sample,
+.credential-preview .light-card-sample { color: #142638; }
+html[data-theme="dark"] .credential-preview {
+  background: #1d3040 !important;
+  color: var(--ahead-ink);
+}
+html[data-theme="dark"] .credential-preview > .gold { color: var(--ahead-gold) !important; }
+html[data-theme="dark"] .study-format {
+  background: var(--ahead-surface) !important;
+  color: var(--ahead-ink) !important;
+  border: 1px solid var(--ahead-border);
+}
+
+/* Readable controls, native fields, links and interaction states. */
+html[data-theme="dark"] button,
+html[data-theme="dark"] .cta {
+  background: var(--ahead-gold);
+  color: #142638;
+}
+html[data-theme="dark"] .cta.outline {
+  background: transparent;
+  color: var(--ahead-ink);
+  border-color: var(--ahead-gold);
+}
+html[data-theme="dark"] #digital .cta { background: #b9d9f0; color: #142f45; }
+html[data-theme="dark"] #corporate .cta { background: #f1ccb0; color: #35271f; }
+html[data-theme="dark"] .theme-switch {
+  background: #263a4b;
+  color: var(--ahead-ink);
+  border-color: var(--ahead-gold);
+}
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] option {
+  background: #1b2e3e;
+  color: var(--ahead-ink);
+  border: 1px solid #8da2b1;
+}
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder { color: var(--ahead-muted); }
+html[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]):focus,
+html[data-theme="dark"] select:focus { border-color: var(--ahead-gold); }
+html[data-theme="dark"] :focus-visible { outline: 2px solid #f3d9aa; outline-offset: 3px; }
+html[data-theme="dark"] ::selection { background: var(--ahead-gold); color: #142638; }
