@@ -1,0 +1,2 @@
+# AHEAD visual identity
+Navy #142638, champagne #cbb184, ivory #f8f5ee. Georgia editorial headings, Arial body. Use the original geometric A monogram, generous whitespace, real licensed photography. Never imply accreditation or confirmed partnerships. Label fictional graduate examples.
