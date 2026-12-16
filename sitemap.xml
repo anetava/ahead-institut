@@ -1,17 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://anetava.github.io/ahead-institut/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/bba/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/corporate/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/digital/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/en/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/school/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/school/prijeti/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/school/prestup/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/school/ekonomika/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/social/</loc></url>
   <url><loc>https://anetava.github.io/ahead-institut/executive/</loc></url>
   <url><loc>https://anetava.github.io/ahead-institut/flex/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/international/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/llb/</loc></url>
   <url><loc>https://anetava.github.io/ahead-institut/premium/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/bba/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/llb/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/absolventi/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/skolne/</loc></url>
   <url><loc>https://anetava.github.io/ahead-institut/professional/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/school/</loc></url>
-  <url><loc>https://anetava.github.io/ahead-institut/social/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/professional/mba/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/professional/mpa/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/professional/msc/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/professional/llm/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/professional/jak-studium-funguje/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/digital/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/digital/ai/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/digital/dovednosti/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/digital/pro-skoly/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/digital/financovani/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/international/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/international/jazyk/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/international/komunity/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/corporate/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/corporate/akademie/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/corporate/specializace/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/partneri/</loc></url>
   <url><loc>https://anetava.github.io/ahead-institut/vyber/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/podminky/</loc></url>
+  <url><loc>https://anetava.github.io/ahead-institut/en/</loc></url>
 </urlset>
