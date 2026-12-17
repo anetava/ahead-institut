@@ -40,3 +40,17 @@ html[data-theme=dark] .palette-corporate{--accent:#f1ccb0;--soft:#4a3028}
 }
 .card:focus-within,.guide-choice:focus-visible{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
 @media(prefers-reduced-motion:reduce){.card,.visual-panel,.callout,.price-card,.step,.example,.calculator,.guide-choice,.namecard,.hero-photo img,.callout-photo img{transition:none!important;transform:none!important}}
+
+/* Distinct editorial palettes, shared across every branch and its cards. */
+.palette-school{--accent:#426039;--soft:#e1ead5}
+.palette-junior{--accent:#80591d;--soft:#f4e3b9}
+.palette-professional{--accent:#374b78;--soft:#dce1f2}
+.palette-digital{--accent:#17627d;--soft:#d5edf7}
+.palette-international{--accent:#704b79;--soft:#ebdeef}
+.palette-corporate{--accent:#854b37;--soft:#f1dcd1}
+html[data-theme=dark] .palette-school{--accent:#c2dba9;--soft:#293b25}
+html[data-theme=dark] .palette-junior{--accent:#f0d291;--soft:#49381e}
+html[data-theme=dark] .palette-professional{--accent:#c2cdf6;--soft:#29334f}
+html[data-theme=dark] .palette-digital{--accent:#a9dff5;--soft:#183c50}
+html[data-theme=dark] .palette-international{--accent:#e0bce9;--soft:#403049}
+html[data-theme=dark] .palette-corporate{--accent:#f3c2ab;--soft:#4b3027}
